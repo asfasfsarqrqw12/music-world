@@ -10,7 +10,7 @@ The project demonstrates basic server-side programming.
 
 ## Team Members
 
-- Amir Temirgali - IT-2512
+- Amir Temirgali, Sanzhar Bissengali - IT-2512
 
 ## Technologies
 
