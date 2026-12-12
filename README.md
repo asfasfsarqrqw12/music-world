@@ -36,9 +36,3 @@ The project demonstrates basic server-side programming.
 - /contact - Contact page
 - /style.css - CSS file
 - Unknown routes - 404 page
-
-## AI Tools Statement
-
-AI tools were used to help understand the assignment
-and prepare the initial code. The code was reviewed
-and tested as part of the learning process.
