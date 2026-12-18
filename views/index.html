@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALBUMLOG</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <a href="/" class="logo">ALBUM<span>LOG</span></a>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="tagline">YOUR MUSIC. YOUR OPINION.</p>
+            <h1>Every album has a story.</h1>
+            <p>Discover music, share your thoughts and keep track of the albums you love.</p>
+
+            <form action="/search" method="GET" class="search-form">
+                <input type="text" name="q" placeholder="Search for an album..." required>
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <section class="albums">
+            <h2>Featured Albums</h2>
+
+            <div class="album-grid">
+                <article class="album-card">
+                    <img src="/images/damn.jpg" alt="DAMN album cover">
+                    <h3>DAMN.</h3>
+                    <p>Kendrick Lamar · 2017</p>
+                    <a href="/item/1">View album</a>
+                </article>
+
+                <article class="album-card">
+                    <img src="/images/blonde.jpg" alt="Blonde album cover">
+                    <h3>Blonde</h3>
+                    <p>Frank Ocean · 2016</p>
+                    <a href="/item/2">View album</a>
+                </article>
+
+                <article class="album-card">
+                    <img src="/images/astroworld.jpg" alt="Astroworld album cover">
+                    <h3>ASTROWORLD</h3>
+                    <p>Travis Scott · 2018</p>
+                    <a href="/item/3">View album</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 ALBUMLOG. Made for music lovers.</p>
+    </footer>
+</body>
+</html>

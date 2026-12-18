@@ -1,9 +1,12 @@
 {
-    "name": "music-world",
+    "name": "albumlog",
     "version": "1.0.0",
-    "description": "A simple music website",
-    "main": "server.js",
+    "description": "Music discovery and review platform",
+    "main": "app.js",
     "scripts": {
-        "start": "node server.js"
+        "start": "node app.js"
+    },
+    "dependencies": {
+        "express": "^5.3.0"
     }
 }
